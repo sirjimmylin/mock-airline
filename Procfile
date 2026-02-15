@@ -1,1 +1,1 @@
-web: gunicorn mock_airline:app
+web: gunicorn mock_airline:app --bind 0.0.0.0:$PORT
